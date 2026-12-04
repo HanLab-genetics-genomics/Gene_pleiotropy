@@ -167,7 +167,7 @@ load("pleiotropy_maindata.RData")
 head(pleiotropy_maindata$pm_ld)
 
 #library(biomaRt)
-#mart <- useEnsembl(biomart = "ensembl", dataset = "hsapiens_gene_ensembl", mirror = "useast", GRCh = 37, useCache = FALSE)
+#mart <- useEnsembl(biomart = "ensembl", dataset = "hsapiens_gene_ensembl", mirror = "useast", GRCh = 37)
 #regions <- c("6:28477797:33448354",   # broad MHC/HLA region
 #             "16:29603941:30198600",  # 16p11.2 BP4-BP5
 #             "22:18600000:21500000",  # 22q11.2 proximal A-D
@@ -178,7 +178,7 @@ head(pleiotropy_maindata$pm_ld)
 #genes <- getBM(attributes = c("chromosome_name", "start_position", "end_position",
 #                              "strand", "hgnc_symbol", "ensembl_gene_id"),
 #               filters = "chromosomal_region",
-#               values = regions,  mart = mart)
+#               values = regions,  mart = mart，useCache = FALSE)
 
 genes <- fread("chromosome_enrichment_geneset.csv")
 head(genes)
