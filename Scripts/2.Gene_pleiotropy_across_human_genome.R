@@ -167,7 +167,7 @@ load("pleiotropy_maindata.RData")
 head(pleiotropy_maindata$pm_ld)
 
 #library(biomaRt)
-#mart <- useEnsembl(biomart = "ensembl", dataset = "hsapiens_gene_ensembl", mirror = "useast")
+#mart <- useEnsembl(biomart = "ensembl", dataset = "hsapiens_gene_ensembl", mirror = "useast", GRCh = 37, useCache = FALSE)
 #regions <- c("6:28477797:33448354",   # broad MHC/HLA region
 #             "16:29603941:30198600",  # 16p11.2 BP4-BP5
 #             "22:18600000:21500000",  # 22q11.2 proximal A-D
